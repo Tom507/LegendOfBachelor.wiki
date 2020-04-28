@@ -14,3 +14,5 @@ public class HelloWorld : MonoBehaviour
 
 }
 ```
+Ein Unity Script muss natürlich Unity Engine nutzen, die Classe muss den selben namen haben wie das Script, und schon kann programmiert werden.
+
