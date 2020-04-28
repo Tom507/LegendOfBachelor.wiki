@@ -24,5 +24,7 @@ Das UI des Quiz:
 
 
 ![UI Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/ZustandUIMachine.PNG)
+
+
 Die Kampfinteraktion:
 ![Sequenzdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Sequence%20Digram.jpg)
