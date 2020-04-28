@@ -18,7 +18,6 @@ Endgegner zu erhalten welcher Prinzessin Bachelor entführt hat.
 
 Am Ende des Spiels ist es die Aufgabe den Engegner mit seinem gesamten Wissen über Softwareentwicklung 
 zu besiegen und die Prinzessin aus seiner Festung zu befreien.
-## aufgabe/ziel
 
 ## Steuerung
 Um sein Ziel verfolgen zu können kann man sich mit den Pfeiltasten oder  **W,A,S,D** frei in der 3D Szene **bewegen**.
