@@ -17,6 +17,8 @@ Das **[Monster]** hat auch eine [Animations/Bewegungs] Funktion und ist in der l
 ![Monster Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Montser_Neu.png)
 
 Das Quiz:
+
+// TODO: Luis Text für quiz verfassen
 ![Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Quiz_Neu.png)
 Das UI des Quiz:
 ![UI Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/ZustandUIMachine.PNG)
