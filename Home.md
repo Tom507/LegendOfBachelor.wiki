@@ -1,8 +1,8 @@
-Welcome to the LegendOfBachelor wiki!
+# Übersicht
 
 Wir als Developer von „Legend of Bachelor“ wollen ein Lernspiel entwickeln, in dem der Benutzer einen [Spieler] auf einer Low Poly 3D-Map steuern kann. Das Ziel des Spiels ist es, sich seinen Bachelor von dem Antagonisten „EVIL LUCKE“ zurückzuholen, der sich in seinem [Schloss], das hoch über der Karte thront, verschanzt hat. Um das Schloss zu erreichen und die 3 Testat-Tore zu öffnen, muss der Spieler drei seltene Artefakte [Schlüssel] von verschwundenen [Monstern] erkämpfen, die in alle Himmelsrichtungen verstreut sind (Süden, Westen, Osten). Die drei Boss-Monster, Rava, Silva und Omni, haben eine Horde von kleineren Lakaien, durch die sich der Held [Spieler] erst kämpfen muss bevor er gegen Rava, Silva und Omni antreten darf. Der [Kampf] gegen jegliche Gegner findet in Form eines [Quizzes] statt, die Fragen sind hierbei aus dem Modul „Softwareentwicklungsprojekt“ der THM im Studiengang Medieninformatik, um den Lernaspekt des Spiels zu integrieren. Bei richtig beantworteter Frage kriegt das Monster Schaden in Höhe der Angriffspunkte des Spielers [AD] bei falsch beantworteter Frage bekommt der Spieler Schaden in Höhe der Angriffskraft des Monsters. Es wird auch ein Dorf geben, in dem es einen [Shop] für Upgrades und eine [Bibliothek] zum Nachlesen von Wissen geben soll. Monster werden dieses Dorf, das durch einen Zaun abgeschirmt wird, nicht betreten können.
 
-Handbuch Spielersicht
+# Handbuch
 ## Spielkonzept
 Die Prinzessin Bachelor wurde entführt und muss vom Spieler wieder befreit werden.
 Der Spieler befindet man sich in einer 3D modellierten Umgebung in welcher man sich frei bewegen.
