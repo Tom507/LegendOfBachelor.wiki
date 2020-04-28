@@ -5,9 +5,7 @@ Unitys Core ist compiled wenn man unity herunterlädt. Wenn man mit unity Arbeit
 ## Voraussetzungen für ein Script
 ```c#
 using System.Collections;
-
 using System.Collections.Generic;
-
 using UnityEngine;
 
 public class HelloWorld : MonoBehaviour
