@@ -10,6 +10,7 @@ Die Kommunikation zwischen den Klassen erfolgt durch Events also Subskription vo
 
 Die ## [Player] Klasse hat die Funktion [Bewegung], [Interaction],  [Abbruch] und  [Pausierung]. Außerdem hat sie variablen für [Hp],  [Defens]  und [Offens ] Werte,  sowie ein Inventar für die Artefakte Besitzen. Der spieler besitzt eine [currentstate] variable die den Playerstate für einen Switch case Speichert. Es gibt die PLayerstates [Kampf], [Bewegen], [Pausierend] und [Shopend].
 
+by Kilian Witzel
 Der Spieler:
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Zust%C3%A4ndeSpieler.png)
 
