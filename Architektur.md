@@ -17,10 +17,10 @@ Das ## [Monster] hat auch eine [Animations/Bewegungs] Funktion und ist in der la
 
 
 Das Monster:
-![Monster Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Monster.png)
+![Monster Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Montser_Neu.png)
 
 Das Quiz:
-![Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Quiz.jpg)
+![Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Quiz_Neu.png)
 Das UI des Quiz:
 ![UI Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_UI_Quiz.PNG)
 Die Kampfinteraktion:
