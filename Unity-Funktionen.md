@@ -3,10 +3,14 @@ Unity ist eine sehr vielseitig einsetzbare gameengine, welche die entwicklung vo
 # Wie ist Unity aufgebaut?
 Unitys Core ist compiled wenn man unity herunterlädt. Wenn man mit unity Arbeitet benutzt man in der regel Die Grafische Oberfläche im Editor. In dieser erstellt man dann C# Classen scripts die man an Objekte in Unity anhängt, nun öffnet man diese mit einer belibige IDE in unserem Fall Visual Studio und hat von hier aus nun den kompletten Zugriff auf alles was im Spiel vor sich geht.
 ## Voraussetzungen für ein Script
-`using System.Collections;
+```c#
+using System.Collections;
+
 using System.Collections.Generic;
+
 using UnityEngine;
 
 public class HelloWorld : MonoBehaviour
 {
-}`
+}
+```
