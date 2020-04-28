@@ -10,13 +10,15 @@ Die Kommunikation zwischen den Klassen erfolgt durch Events also Subskription vo
 
 Die ## [Player] Klasse hat die Funktion [Bewegung], [Interaction],  [Abbruch] und  [Pausierung]. Außerdem hat sie variablen für [Hp],  [Defens]  und [Offens ] Werte,  sowie ein Inventar für die Artefakte Besitzen. Der spieler besitzt eine [currentstate] variable die den Playerstate für einen Switch case Speichert. Es gibt die PLayerstates [Kampf], [Bewegen], [Pausierend] und [Shopend].
 
+Der Spieler:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/Zust%C3%A4ndeSpieler.png)
+
 Das ## [Monster] hat auch eine [Animations/Bewegungs] Funktion und ist in der lage den [Player] in einen Kampf zu ziehen [Playerstate = [Kampf]] anders herum hat auch der [Player] die Möglichkeit fliehende [Monster] anzugreifen wenn er ihnen zu nahe kommt. Demnach hat auch die [Monster] Klasse eine [currentstate] Varibale um den [AIstate] zu speichern. Die Interaktionen der beiden Modelle [Player] und [Monster] oder [Player] und [Shop] erfolgt über [Trigger] und die Funktion [onTriggerenter] von UNITY .Die [OnTriggerenter]-Funktion beschreib was beim eintritt eines Triggers z.B. [PLayer oder [Monter] in diesem bestimmten Fall passiert z.B. [Monster] trift auf [Player] [Kampf] beginnt.
 
 
 Das Monster:
 ![Monster Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Monster.png)
-Der Spieler:
-![](https://github.com/Tom507/LegendOfBachelor/blob/master/Zust%C3%A4ndeSpieler.png)
+
 Das Quiz:
 ![Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Quiz.jpg)
 Das UI des Quiz:
