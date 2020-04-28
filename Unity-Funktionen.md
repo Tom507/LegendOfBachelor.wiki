@@ -14,7 +14,9 @@ public class HelloWorld : MonoBehaviour
 
 }
 ```
-Ein Unity Script muss natürlich Unity Engine nutzen, die Classe muss den selben namen haben wie das Script, und schon kann programmiert werden.
+Ein Unity Script muss natürlich Unity Engine nutzen, die Klasse muss den selben Namen haben wie das Script, und schon kann programmiert werden.
 
+
+Das [Unity Terrain Tool](https://docs.unity3d.com/Manual/terrain-Tools.html) wird verwendet um das gelände zu erstellen.
 
 
