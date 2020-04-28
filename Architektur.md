@@ -21,6 +21,8 @@ Das Quiz:
 // TODO: Luis Text für quiz verfassen
 ![Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Quiz_Neu.png)
 Das UI des Quiz:
+
+
 ![UI Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/ZustandUIMachine.PNG)
 Die Kampfinteraktion:
 ![Sequenzdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Sequence%20Digram.jpg)
