@@ -1,7 +1,7 @@
 # Was ist Unity, Warum Unity?
-Unity ist eine sehr vielseitig einsetzbare Gameengine, welche die entwicklung von 3d Anwendungen durch eine robuste Grafik und physikengine und tonnenweise weiterer Features sowie eine gute Benutzeroberfläche sehr erleichtert. Unity hat eine risiege Comunity, daher viele nutzbare Recourcen sowohl auf Youtube als auch im integrieten Asset Store.
+Unity ist eine sehr vielseitig einsetzbare Game Engine, welche die Entwicklung von 3D-Anwendungen durch eine robuste Grafik- und Physik Engine und tonnenweise weiterer Features, sowie eine gute Benutzeroberfläche sehr erleichtert. Unity hat eine riesige Community, daher viele nutzbare Ressourcen, sowohl auf YouTube, als auch im integrierten Asset Store.
 # Wie ist Unity aufgebaut?
-Unitys Core ist compiled wenn man unity herunterlädt. Wenn man mit unity Arbeitet benutzt man in der regel Die Grafische Oberfläche im Editor. In dieser erstellt man dann C# Classen scripts die man an Objekte in Unity anhängt, nun öffnet man diese mit einer belibige IDE in unserem Fall Visual Studio und hat von hier aus nun den kompletten Zugriff auf alles was im Spiel vor sich geht.
+Unitys Core ist compiled wenn man Unity herunterlädt. Wenn man mit Unity arbeitet, benutzt man in der Regel die grafische Oberfläche im Editor. In dieser erstellt man dann C# Klassen Scripts, die man an Objekte in Unity anhängt. Nun öffnet man diese mit einer beliebigen IDE, in unserem Fall Visual Studio 2019, und hat von hier aus den kompletten Zugriff auf alles, was im Spiel vor sich geht.
 ## Einführung in den Editor
 
 ## Einführung ins Scripting
@@ -21,6 +21,6 @@ Ein Unity Script muss natürlich Unity Engine nutzen, die Klasse muss den selben
 ## Genutzte Unity Features
 ### Scripting Features
 ### Editor Features
-Das [Unity Terrain Tool](https://docs.unity3d.com/Manual/terrain-Tools.html) wird verwendet um das gelände zu erstellen.
+Das [Unity Terrain Tool](https://docs.unity3d.com/Manual/terrain-Tools.html) wird verwendet um das Gelände zu erstellen.
 
 
