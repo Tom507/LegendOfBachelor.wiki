@@ -18,7 +18,12 @@ Das **[Monster]** hat eine [Animations/Bewegungs] Funktion und ist in der Lage, 
 
 Das Quiz:
 
-// TODO: Luis Text für quiz verfassen
+Das [Quiz] stellt dem [Player] im Kampf eine Frage. Diese Frage wird vom [Player] entweder richtig oder falsch beantwortet.
+Bei richtiger Antwort fügt der [Player] dem [Monster] [Damage] zu, bei falscher Antwort erhält der [Player][Damage].
+Die visuelle Umsetzung der beiden Ergebnisse übernimmt die [UIMachine] mit den Funktionen [flashRight()/flashWrong()].
+Der Kampf läuft nach beantworteter Frage weiter, durch die Funktion [NextQuestion] wird dem [Player] eine weitere Frage
+gestellt.
+Tritt nun das Event Kampf-Ende auf, wird die UIMachine zurück auf die GameUI gesetzt und das Quiz wird beendet.
 ![Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Quiz_Neu.png)
 
 Das UI:
