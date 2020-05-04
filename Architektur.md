@@ -1,18 +1,18 @@
 # Projekt Aufbau 
 
-Aus Entwickler Sicht wollen wir klare Stuckturen schaffen um im Verlaufe des Projekt einen Möglichst Cleanen Code zu erreichen. Daher Teilen wir Game-objeckte in Klassen auf die mal nur ein Objekt,  wie die [Player] Klasse mal mehrer Objekte wie [Interactebels] haben werden. Es muss eine Monster und Interacteble Klasse geben, sowie Eine UI-Maschine, eine Shop, eine Bibliotheks und natürlich die Antagonisten Klasse.
+Aus Entwickler Sicht wollen wir klare Strukturen schaffen, um im Verlaufe des Projekts einen möglichst cleanen Code zu erreichen. Daher Teilen wir Game-Objeckte in Klassen auf, die mal nur ein Objekt,  wie die [Player] Klasse, oder auch mal mehrer Objekte, wie [Interactebels], haben werden. Es muss eine Monster und Interacteble Klasse geben, sowie Eine UI-Maschine, eine Shop-, eine Bibliothek- und natürlich die Antagonisten Klasse.
 
 // Übersichtsdiagramm
 ## Die Kommunikation
-Die Kommunikation zwischen den Klassen erfolgt durch Events also Subskription von Key-Methoden. Das heißt als Beispiel das die Methode [Interaction] zwar vom Spieler ausgelöst wird also auch die Methode in dieser Klasse steht, jedoch wird  bei der Ausführung der Methode einen Befehl and die Klasse [LoB-Events] geschickt. Hier werden alle Subskription Methoden wie bei einer Postleitstelle verwalltet und dann an die Subskribent die, um beim Beispiel zu bleiben die [Interaction] Methode subskribt haben eine Mitteilung bekommen das diese jetzt ausgeführt wurde. Die Subskribent-Funktion löst dann eigene Methoden in den jeweiligen Subskriber KLassen aus,
+Die Kommunikation zwischen den Klassen erfolgt durch Events, also Subscription von Key-Methoden. Das heißt beispilsweise, dass die Methode [Interaction] zwar vom Spieler ausgelöst wird, also auch die Methode in dieser Klasse steht, jedoch wird  bei der Ausführung der Methode einen Befehl an die Klasse [LoB-Events] geschickt. Hier werden alle Subscription Methoden wie bei einer Postleitstelle verwaltet und dann an die Subskribent die, um beim Beispiel zu bleiben, die [Interaction] Methode subscribed haben. Sie bekommen eine Mitteilung, dass diese jetzt ausgeführt wurde. Die Subscribent-Funktion löst dann eigene Methoden in den jeweiligen Subscriber Klassen aus,
 ## Klassenstates
 
 
-Die **[Player]** Klasse hat die Funktion [Bewegung], [Interaction],  [Abbruch] und  [Pausierung]. Außerdem hat sie variablen für [Hp],  [Defens]  und [Offens ] Werte,  sowie ein Inventar für die Artefakte Besitzen. Der spieler besitzt eine [currentstate] variable die den Playerstate für einen Switch case Speichert. Es gibt die PLayerstates [Kampf], [Bewegen], [Pausierend] und [Shopend].
+Die **[Player]** Klasse hat die Funktion [Bewegung], [Interaction],  [Abbruch] und  [Pausierung]. Außerdem hat sie Variablen für [Hp],  [Defens]  und [Offens] Werte,  sowie ein Inventar für die Artefakte des Spielers. Der Spieler besitzt eine [currentstate] Variable die den Playerstate für einen Switch Case speichert. Es gibt die Playerstates [Kampf], [Bewegen], [Pausierend] und [Shopend].
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Spieler_Neu.png)
 
-Das **[Monster]** hat auch eine [Animations/Bewegungs] Funktion und ist in der lage den [Player] in einen Kampf zu ziehen [Playerstate = [Kampf]] anders herum hat auch der [Player] die Möglichkeit fliehende [Monster] anzugreifen wenn er ihnen zu nahe kommt. Demnach hat auch die [Monster] Klasse eine [currentstate] Varibale um den [AIstate] zu speichern. Die Interaktionen der beiden Modelle [Player] und [Monster] oder [Player] und [Shop] erfolgt über [Trigger] und die Funktion [onTriggerenter] von UNITY .Die [OnTriggerenter]-Funktion beschreib was beim eintritt eines Triggers z.B. [PLayer oder [Monter] in diesem bestimmten Fall passiert z.B. [Monster] trift auf [Player] [Kampf] beginnt.
+Das **[Monster]** hat eine [Animations/Bewegungs] Funktion und ist in der Lage, den [Player] in einen Kampf zu ziehen [Playerstate = [Kampf]]. Andersherum hat auch der [Player] die Möglichkeit, fliehende [Monster] anzugreifen, wenn er ihnen zu nahe kommt. Folglich hat auch die [Monster] Klasse eine [currentstate] Varibale, um den [AIstate] zu speichern. Die Interaktionen der beiden Modelle [Player] und [Monster], oder [Player] und [Shop], erfolgt über [Trigger] und die Funktion [onTriggerEnter] von UNITY. Die [OnTriggerEnter]-Funktion beschreibt, was beim Eintritt in einen Trigger z.B. [PLayer oder [Monster], in diesem bestimmten Fall passiert. Beispielsweise [Monster] trifft auf [Player] --> [Kampf] beginnt.
 
 ![Monster Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Montser_Neu.png)
 
@@ -20,8 +20,46 @@ Das Quiz:
 
 // TODO: Luis Text für quiz verfassen
 ![Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Quiz_Neu.png)
-Das UI des Quiz:
 
+Das UI:
+Das User Interface (UI) von "Legend Of Bachelor" ist in die Bereiche GameUI, QuizUI und ShopUI untergliedert (weitere Bereiche, wie BibliothekUI, folgen).
+
+- GameUI:
+  Das GameUI ist das UI, das der Spieler während er über die Karte läuft sieht. Aktuell beinhaltet es nur den Lebensbalken 
+  des Spielers.
+  Folgen sollen noch Elemente, die dem Spieler zeigen, wie viele Schlüssel, wie viel Geld und wie viele Erfahrungspunkte 
+  er hat.
+  Auch ein kleines Inventar für die im Shop gekauften Items soll noch implementiert werden.
+
+- QuizUI:
+  Das QuizUI öffnet sich, sobald ein Monster den Trigger-Radius des Spielers betritt. Zur Zeit werden folgende Elemete 
+  eingeschaltet:
+  - Lebensbalken des Spielers
+  - Lebensbalken des Monsters
+  - eine Überschrift
+  - die gestellte Frage
+  - 4 Antwortmöglichkeiten
+
+  Bei Beantwortung einer Frage werden für jeweils 3 Sekunden folgende Elemente eingeblendet:
+  - Frage falsch beantwortet --> Text "Falsch" erscheint
+  - Frage richtig beantwortet --> Text "Richtig" und zwei Smilies erscheinen
+
+  Das QuizUI schließt sich erst wieder, wenn:
+  1. Alle Fragen beantwortet wurden, bzw. das Monster stirbt
+  oder
+  2. Der Spieler stirbt.
+
+  Weiterhin soll noch ein UI-Element implementiert werden, das nach dem Quiz anzeigt, was der Spieler gewonnen hat 
+  (Erfahrungspunkte, Geld, Schlüssel für Luckes Lair)
+
+- ShopUI:
+  Das ShopUI geht auf, sobald der Spieler in den Trigger vor dem Shop tritt. Folgende UI-Elemente erscheinen:
+  - Ein Hinweistext oben links im Eck, in dem steht, wie man ein Item kauft und wie man den Shop wieder verlässt
+  - Nachricht "Gekauft!" --> erscheint für 2 Sekunden, sobald der Spieler ein Item gekauft hat
+  - Nachricht "Nicht genug Geld" --> erscheint für 2 Sekunden, wenn der Spieler versucht ein Item zu kaufen, für das er 
+    nicht genug Geld hat
+
+  Angaben zum Preis der Items sollen noch folgen, sind bisher aber noch nicht implementiert.
 
 ![UI Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/ZustandUIMachine.PNG)
 
