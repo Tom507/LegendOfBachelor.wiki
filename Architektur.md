@@ -22,6 +22,7 @@ Das Quiz:
 ![Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Quiz_Neu.png)
 
 Das UI:
+
 Das User Interface (UI) von "Legend Of Bachelor" ist in die Bereiche GameUI, QuizUI und ShopUI untergliedert (weitere Bereiche, wie BibliothekUI, folgen).
 
 - GameUI:
