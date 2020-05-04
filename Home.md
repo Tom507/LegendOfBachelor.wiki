@@ -76,5 +76,5 @@ Die drei Zwischenbosse besitzen je einen Schlüssel zu Luckes Lair und vertreten
 
 Hat man die drei Zwischenbosse besiegt und deren Schlüssel eingesammelt, hat man die Möglichkeit Luckes Lair zu betreten und sich seinen Fragen zu stellen.
 Diese beziehen sich auf das gesamte Wissen des Moduls Softwareentwicklung.
-Es wird eine bestimmte Anzahl an Fragen gestellt. Mindestens die Hälfte dieser Fragen muss richitg beantwortet werden,  
+Es wird eine bestimmte Anzahl an Fragen gestellt. Mindestens die Hälfte dieser Fragen muss richtig beantwortet werden,  
 um Lucke zu besiegen und Prinzessin Bachelor zu befreien.
