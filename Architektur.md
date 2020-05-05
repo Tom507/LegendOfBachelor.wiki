@@ -12,14 +12,16 @@ Die Kommunikation zwischen den Klassen erfolgt durch Events, also Subscription v
             }
 ```
 Hier werden alle Subscriber Methoden wie bei einer Postleitstelle verwaltet und dann an die Subskriber die z.B. die [Interacting] Methode subscribed haben weitergeleitet.
-`    public event Action onInteracting;
+```C#
+    public event Action onInteracting;
     public void Interacting()
     {
         if (onInteracting != null)
         {
             onInteracting();
         }
-    }`
+    }
+```
 , also auch die Methode in dieser Klasse steht, jedoch wird    Sie bekommen eine Mitteilung, dass diese jetzt ausgeführt wurde. Die Event-Funktion z.B. onInteraction() löst dann eigene Methoden in den jeweiligen Subscriber Klassen aus
 
 ## Klassenstates
