@@ -1,6 +1,6 @@
 # Projekt Aufbau 
 
-Aus Entwickler Sicht wollen wir klare Strukturen schaffen, um im Verlaufe des Projekts einen möglichst cleanen Code zu erreichen. Daher Teilen wir Game-Objeckte in Klassen auf, die mal nur ein Objekt,  wie die [Player] Klasse, oder auch mal mehrer Objekte, wie [Interactebels], haben werden. Es muss eine Monster und Interacteble Klasse geben, sowie Eine UI-Maschine, eine Shop-, eine Bibliothek- und natürlich die Antagonisten Klasse.
+Aus Entwickler Sicht wollen wir klare Strukturen schaffen, um im Verlaufe des Projekts einen möglichst cleanen Code zu erreichen. Daher Teilen wir Game-Objekte in Klassen auf, die mal nur ein Objekt,  wie die [Player] Klasse, oder auch mal mehrer Objekte, wie [Interactebels], haben werden. Es muss eine Monster und Interacteble Klasse geben, sowie Eine UI-Maschine, eine Shop-, eine Bibliothek- und natürlich die Antagonisten Klasse.
 
 // Übersichtsdiagramm
 ## Die Kommunikation
