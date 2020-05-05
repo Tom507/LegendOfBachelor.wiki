@@ -4,7 +4,24 @@ Aus Entwickler Sicht wollen wir klare Strukturen schaffen, um im Verlaufe des Pr
 
 // Übersichtsdiagramm
 ## Die Kommunikation
-Die Kommunikation zwischen den Klassen erfolgt durch Events, also Subscription von Key-Methoden. Das heißt beispilsweise, dass die Methode [Interaction] zwar vom Spieler ausgelöst wird, also auch die Methode in dieser Klasse steht, jedoch wird  bei der Ausführung der Methode einen Befehl an die Klasse [LoB-Events] geschickt. Hier werden alle Subscription Methoden wie bei einer Postleitstelle verwaltet und dann an die Subskribent die, um beim Beispiel zu bleiben, die [Interaction] Methode subscribed haben. Sie bekommen eine Mitteilung, dass diese jetzt ausgeführt wurde. Die Subscribent-Funktion löst dann eigene Methoden in den jeweiligen Subscriber Klassen aus,
+Die Kommunikation zwischen den Klassen erfolgt durch Events, also Subscription von Event-Methoden. Das heißt beispilsweise, dass die Methode [Interacting] vom Spieler ausgelöst wird. Bei der Ausführung der Methode einen Befehl an die Klasse [LoB-Events] geschickt.
+```C#
+            if (Input.GetButtonDown("Interaction"))
+            {
+                LOBEvents.current.Interacting();
+            }
+```
+Hier werden alle Subscriber Methoden wie bei einer Postleitstelle verwaltet und dann an die Subskriber die z.B. die [Interacting] Methode subscribed haben weitergeleitet.
+`    public event Action onInteracting;
+    public void Interacting()
+    {
+        if (onInteracting != null)
+        {
+            onInteracting();
+        }
+    }`
+, also auch die Methode in dieser Klasse steht, jedoch wird    Sie bekommen eine Mitteilung, dass diese jetzt ausgeführt wurde. Die Event-Funktion z.B. onInteraction() löst dann eigene Methoden in den jeweiligen Subscriber Klassen aus
+
 ## Klassenstates
 
 
