@@ -30,12 +30,7 @@ Die Event-Funktion [onInteracting()] löst dann eigene Methoden in den jeweilige
     private void BuySelectedItem()
     {
         
-        var itemToBuy = selectedItem.GetComponent<ShopItem>();
-        if (shoppingStarted)
-        {
-            itemToBuy.buy();
-        }
-        shoppingStarted = true;
+        ...
     }
 ```
 
