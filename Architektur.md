@@ -26,6 +26,7 @@ Die Event-Funktion [onInteracting()] löst dann eigene Methoden in den jeweilige
 
 ```C#
     LOBEvents.current.onInteracting += BuySelectedItem;
+
     private void BuySelectedItem()
     {
         
