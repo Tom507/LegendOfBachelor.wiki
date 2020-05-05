@@ -23,6 +23,7 @@ Hier werden alle Subscriber Methoden wie bei einer Postleitstelle verwaltet und 
     }
 ```
 Die Event-Funktion [onInteracting()] löst dann eigene Methoden in den jeweiligen Subscriber Klassen aus.
+
 ´´´C#
     LOBEvents.current.onInteracting += BuySelectedItem;
     private void BuySelectedItem()
