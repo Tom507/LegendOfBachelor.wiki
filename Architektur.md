@@ -50,7 +50,7 @@ Das **[Monster]** hat eine [Animations/Bewegungs] Funktion und ist in der Lage, 
 
 ![Monster Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Montser_Neu.png)
 
-Das Quiz:
+### Das Quiz:
 
 Das [Quiz] stellt dem [Player] im Kampf eine Frage. Diese Frage wird vom [Player] entweder richtig oder falsch beantwortet.
 Bei richtiger Antwort fügt der [Player] dem [Monster] [Damage] zu, bei falscher Antwort erhält der [Player][Damage].
