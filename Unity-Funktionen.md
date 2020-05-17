@@ -13,7 +13,7 @@ Es gibt sehr viele sehr gute Unity Tutorials im Internet und auch auf Youtube, h
 * [Tutorials by Daniel Weinlein](https://www.danielweinlein.de/tutorials/unity-3d-1/)
 
 
-## Einführung ins Scripting
+## Vorraussetzungen für Unity Scripts
 ```c#
 using System.Collections;
 using System.Collections.Generic;
