@@ -17,22 +17,45 @@ Referenzen:
 ## 3D Modelle
 Landschaft:
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Baum_collection.png)
+
 # Charaktere:
 Spieler:
-https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Held.png
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Held.png)
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/Spieler_WalkCycle.png)
 
 # Monster:
 Evil_Duck
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_EvilDuck.png)
 
 # Endgegener:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Lucke.png)
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Evil_L.png)
+
+# Nicht  Spielbare Charaktere
+weiblich:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/Spieler_W.png)
+
 # Items:
 Degen:
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Degen.png)
+
+Rüstung:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_R%C3%BCstung_spieler.png)
+
+Schild:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Schild.png)
+
 # Heiltrank:
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Heiltrank.png)
+
 # Objekte:
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_B%C3%BCcher_rigth.png)
 
-# Umgebung:
+# Shop:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Laden_WIP.png)
+
+Regal:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/ShopRegal.png)
+
+Vitrine:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Vitrine.png)
