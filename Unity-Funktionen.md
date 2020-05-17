@@ -21,11 +21,19 @@ using UnityEngine;
 
 public class HelloWorld : MonoBehaviour
 {
-
-
+    void Start()
+    {
+        gameObject.GetComponent<Rigidbody>().addForce(Vector3.up * 10);
+    }
 }
 ```
 Ein Unity Script muss natürlich Unity Engine nutzen, die Klasse muss den selben Namen haben wie das Script, und schon kann programmiert werden.
+
+Scripts die Unity Funktionen nutzen sollen müssen `MonoBehaviuor` abgeleitet werden. Dadurch ruft Unity im Script zu Verschiedenen Zeiten im laufenden Spiel verschiedene Funktionen wie:
+* `void Start()`
+* `void Update()`
+* `void OnTriggerEnter()`
+Und viele weitere. Innerhalb dieser Funktionen kann Funktionalitäten Implementieren.
 
 Man kann nun beispielsweise `public GameObject` Variablen erstellen und diese dann wenn man möchte aus dem Editor Füllen, oder im Editor einen Rigidbody an ein Objekt anfügen und dann Kräfte mit `Rigidbody.AddForce(vector3)`auf ein objekt wirken lassen.
 
