@@ -27,8 +27,19 @@ public class HelloWorld : MonoBehaviour
 Ein Unity Script muss natürlich Unity Engine nutzen, die Klasse muss den selben Namen haben wie das Script, und schon kann programmiert werden.
 
 ## Genutzte Unity Features
+Hier wird Aufgelistet, welche Features von Untiy wir maßgeblich verwendet haben.
+Dies wurde unterteilt in Scripting und Editor Features wobei nahezu alle Features die im Script verwendet werden erst im Editor Aktiviert oder in der Welt plaziert werden müssen.
+
 ### Scripting Features
+* Collision / Physics
+* Navigation Meshes / NavMesh Agents
+* UI Elements
 ### Editor Features
+* Unity Terrain Editor
+ermöglicht uns 
+* Shaders / Materials
+Definieren die Oberfläche also Reflektionen, Transparenz, usw. sowie die Farbe der objekte
+* 
 Das [Unity Terrain Tool](https://docs.unity3d.com/Manual/terrain-Tools.html) wird verwendet um das Gelände zu erstellen.
 
 
