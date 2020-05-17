@@ -38,7 +38,7 @@ Dies wurde unterteilt in Scripting und Editor Features wobei nahezu alle Feature
 * Unity Terrain Editor
 ermöglicht uns 
 * Shaders / Materials
-Definieren die Oberfläche also Reflektionen, Transparenz, usw. sowie die Farbe der objekte
+  * Definieren die Oberfläche also Reflektionen, Transparenz, usw. sowie die Farbe der objekte
 * 
 Das [Unity Terrain Tool](https://docs.unity3d.com/Manual/terrain-Tools.html) wird verwendet um das Gelände zu erstellen.
 
