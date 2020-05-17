@@ -5,6 +5,7 @@
 3.3D Modelle
 
 ## Vision
+Ziel ist es ein Lernspiel im Indie Design mit 3D Modellen die möglichst wenig Polygone besitzen zu entwicklen. 
 
 
 ## Moodboard
@@ -31,6 +32,7 @@ Evil_Duck
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_EvilDuck.png)
 
 Bug:
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/bug.JPG)
 
 # Endgegener:
@@ -59,6 +61,7 @@ Schild:
 
 # Dorf:
 Scheune:
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/scheune.JPG)
 
 Shop:
