@@ -6,9 +6,11 @@ Unitys Core ist compiled wenn man Unity herunterlädt. Wenn man mit Unity arbeit
 Es gibt Sehr viele sehr gute Unity Tutorials im Internet und auf Youtube, hier sind ein paar gute adressen festgehalten:
 
 * [Official Unity Tutorials](https://learn.unity.com/tutorials)
-* [Brackeys auf Youtube](https://www.youtube.com/user/Brackeys)
-* [Sykoo auf Youtube](https://www.youtube.com/user/SykooTV)
+* [YouTube Brackeys](https://www.youtube.com/user/Brackeys)
+* [YouTube Sykoo](https://www.youtube.com/user/SykooTV)
+* [YouTube Jonas](https://www.youtube.com/channel/UC_p_9arduPuxM8DHTGIuSOg)
 * [Tutorials by Daniel Weinlein](https://www.danielweinlein.de/tutorials/unity-3d-1/)
+
 
 ## Einführung ins Scripting
 ```c#
