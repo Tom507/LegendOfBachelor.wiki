@@ -8,7 +8,7 @@ Es gibt Sehr viele sehr gute Unity Tutorials im Internet und auf Youtube, hier s
 * [Official Unity Tutorials](https://learn.unity.com/tutorials)
 * [YouTube Brackeys](https://www.youtube.com/user/Brackeys)
 * [YouTube Sykoo](https://www.youtube.com/user/SykooTV)
-* [YouTube Jonas](https://www.youtube.com/channel/UC_p_9arduPuxM8DHTGIuSOg)
+* [YouTube Jonas Tyroller](https://www.youtube.com/channel/UC_p_9arduPuxM8DHTGIuSOg)
 * [Tutorials by Daniel Weinlein](https://www.danielweinlein.de/tutorials/unity-3d-1/)
 
 
