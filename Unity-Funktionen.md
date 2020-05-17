@@ -31,10 +31,10 @@ Hier wird Aufgelistet, welche Features von Untiy wir maßgeblich verwendet haben
 Dies wurde unterteilt in Scripting und Editor Features wobei nahezu alle Features die im Script verwendet werden erst im Editor Aktiviert oder in der Welt plaziert werden müssen.
 
 ### Scripting Features
-* [Collisiders](https://docs.unity3d.com/Manual/CollidersOverview.html)
+* [Colliders](https://docs.unity3d.com/Manual/CollidersOverview.html)
   * Ermöglicht uns die Detektion von objekten in der Umgebung --> Trigger
   * Verhindert Überlappung von Objekten in der Scene
-* Navigation Meshes / NavMesh Agents
+* [Navigation](https://docs.unity3d.com/Manual/nav-NavigationSystem.html) Meshes / NavMesh Agents
   * Mithilfe von Nav Mesh haben wir die 
 * UI Elements
 ### Editor Features
