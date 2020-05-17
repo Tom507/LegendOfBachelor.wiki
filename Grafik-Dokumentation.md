@@ -17,12 +17,22 @@ Referenzen:
 ## 3D Modelle
 Landschaft:
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Baum_collection.png)
-Charaktere:
+# Charaktere:
+Spieler:
+https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Held.png
 
-Monster:
+# Monster:
+Evil_Duck
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_EvilDuck.png)
 
-Endgegener:
+# Endgegener:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Evil_L.png)
+# Items:
+Degen:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Degen.png)
+# Heiltrank:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Heiltrank.png)
+# Objekte:
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_B%C3%BCcher_rigth.png)
 
-Items:
-
-Umgebung:
+# Umgebung:
