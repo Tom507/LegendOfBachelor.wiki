@@ -17,6 +17,7 @@ Folgende Grafiken zeigen den Low Poly Stil der im Projekt verfolgt werden soll.
 
 Folgende Referenz eines alten Mittelalterdorfes soll zur orientierung 
 des Dorfes dienen wie man dieses designen und aufbauen könnte.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/P1020780-1024x733.png)
 
 
@@ -25,46 +26,67 @@ des Dorfes dienen wie man dieses designen und aufbauen könnte.
 ### Landschaft
 
 Folgende Rendering zeigt die auswahl der Bäume welche für die Landschaft verwendet werden.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Baum_collection.png)
 
 ### Luckes Lair
 
 Hier wird das Lair vom Endgegener Evil Lucke gezeigt in welche man sich Eintritt verschaffen muss 
 um gegen ihn antreten zu können.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/lair.JPG)
 
 # Charaktere:
 
 ### Spieler
 Folgender Charakter stellt den Spieler dar, den man steuern kann.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Held.png)
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Spieler_WalkCycle.png)
 
 # Monster:
 
 ### Evil_Duck
-Ein größerer Gegner der zu bezwingen ist um Zugang zu Evil Lucke zu bekommen ist die Ente Evil Duck.
+
+Evil Duck ist einer von 3 größerer Gegner der zu bezwingen ist um Zugang zu Evil Lucke zu bekommen ist die Ente Evil Duck.
 Diese sieht man auf folgendem Bild.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_EvilDuck.png)
 
 ### Bug
 
+Dieser Charakter ist ein weiterer von 3 größeren Gegnern welche man besiegen muss um Zugang zum Lair zu erhalten.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/bug.JPG)
 
 # Endgegener:
+### Evil Lucke
+
+Folgender Charakter, Evil Lucke, ist der Endgegner des spiels, welchen man mit all seinem Wissen besiegen muss um Prinzessin Bachelor zu befreien.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Lucke.png)
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Evil_L.png)
 
 # Nicht  Spielbare Charaktere
-weiblich:
+
+### Prinzessin Bachelor
+
+Dieser Charakter, welchen man auf folgendem Bild sieht ist Prinzessin Bachelor.
+Sie wurde von Evil Lucke entführt und muss vom Spieler befreit werden.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Spieler_W.png)
 
 # Items:
-Degen:
+
+Folgende Items wie Rüstung, Waffen und Tränke sind im spiel zu erhalten.
+
+### Degen
+
+Der Degen, welchen man hier sieht, ist eine Angriffswaffe um den Gegnern mehr Schaden zuzufügen.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Degen.png)
 
-Rüstung:
+### Rüstung
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_R%C3%BCstung_spieler.png)
 
 Schild:
