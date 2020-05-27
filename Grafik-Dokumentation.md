@@ -87,12 +87,23 @@ Der Degen, welchen man hier sieht, ist eine Angriffswaffe um den Gegnern mehr Sc
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Degen.png)
 
 ### Rüstung
+
+Folgende Rüstung besteht aus folgenden 4 Teilen.
+Helm, Oberteil, Handschuhe, Stiefel.
+Jedes Teil ist seperat im Shop zu kaufen und verbessert entweder die Verteidung im Kampf.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_R%C3%BCstung_spieler.png)
 
-Schild:
+### Schild
+
+Mit dem Schild, welches man auf folgendem Bild und der Spieler in der Hanfd halten kann, ist es möglich die Verteidung des Spielers zu erhöhen, so dass dieser weniger Schaden erleidet.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Schild.png)
 
-# Heiltrank:
+# Heiltrank
+
+Folgendes Bild zeigt einen Heiltrank, mit dem es dem Spieler möglich ist sein Leben nach einem Kampf wieder aufzufüllen.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Heiltrank.png)
 
 # Objekte:
