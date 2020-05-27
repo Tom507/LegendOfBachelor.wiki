@@ -9,9 +9,14 @@ Ziel ist es ein Lernspiel im Indie Design mit 3D Modellen die möglichst wenig P
 
 
 ## Moodboard
+
+Folgende Grafiken zeigen den Low Poly Stil der im Projekt verfolgt werden soll.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/56993-wip11.png)
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/a7NTK.png)
-Referenzen:
+
+Folgende Referenz eines alten Mittelalterdorfes soll zur orientierung 
+des Dorfes dienen wie man dieses designen und aufbauen könnte.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/P1020780-1024x733.png)
 
 
