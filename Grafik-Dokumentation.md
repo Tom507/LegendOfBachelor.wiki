@@ -21,26 +21,34 @@ des Dorfes dienen wie man dieses designen und aufbauen könnte.
 
 
 ## 3D Modelle
-Landschaft:
 
-Folgende REndering zeigt die auswahl der Bäume welche für die Landschaft verwendet werden.
+### Landschaft
+
+Folgende Rendering zeigt die auswahl der Bäume welche für die Landschaft verwendet werden.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Baum_collection.png)
 
-Luckes Lair:
+### Luckes Lair
 
-
+Hier wird das Lair vom Endgegener Evil Lucke gezeigt in welche man sich Eintritt verschaffen muss 
+um gegen ihn antreten zu können.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/lair.JPG)
 
 # Charaktere:
-Spieler:
+
+### Spieler
+Folgender Charakter stellt den Spieler dar, den man steuern kann.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Held.png)
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Spieler_WalkCycle.png)
 
 # Monster:
-Evil_Duck
+
+### Evil_Duck
+Ein größerer Gegner der zu bezwingen ist um Zugang zu Evil Lucke zu bekommen ist die Ente Evil Duck.
+Diese sieht man auf folgendem Bild.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_EvilDuck.png)
 
-Bug:
+### Bug
+
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/bug.JPG)
 
