@@ -22,9 +22,13 @@ des Dorfes dienen wie man dieses designen und aufbauen könnte.
 
 ## 3D Modelle
 Landschaft:
+
+Folgende REndering zeigt die auswahl der Bäume welche für die Landschaft verwendet werden.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Baum_collection.png)
 
 Luckes Lair:
+
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/lair.JPG)
 
 # Charaktere:
