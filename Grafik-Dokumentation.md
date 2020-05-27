@@ -100,25 +100,46 @@ Mit dem Schild, welches man auf folgendem Bild und der Spieler in der Hanfd halt
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Schild.png)
 
-# Heiltrank
+### Heiltrank
 
 Folgendes Bild zeigt einen Heiltrank, mit dem es dem Spieler möglich ist sein Leben nach einem Kampf wieder aufzufüllen.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Heiltrank.png)
 
 # Objekte:
+
+### Bücher
+
+Die Bücher welches davon ein Charakter im Dorf in der Hand hält und liest, 
+dienen dazu um sich Wissen anzueigenen oder nachzulesen.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_B%C3%BCcher_rigth.png)
 
 # Dorf:
-Scheune:
+
+Folgende Bilder zeigen die Gebäude aus denen das Dorf gebaut wird.
+
+### Scheune
+
+Die Scheune dient für ein realistischeres Gefühl für den Spieler wenn dieser sich genauer im Dorf umschaut.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/scheune.JPG)
 
-Shop:
+### Shop
+
+Im Shop gibt es die Möglichkeit mit diesem zu interagieren und sich ausrüstung oder Items zu kaufen.
+Auf der Ladentheke sind diese Items ausgestellt.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Laden_WIP.png)
 
-Regal:
+### Regal
+
+Folgendes Regal dient dem shop zur Dekoration damit dieser nicht so leer steht.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/ShopRegal.png)
 
-Vitrine:
+### Vitrine
+
+Die Vitrine gibt dem Shop ebenfalls mehr realismus und soll mit  Items befüllt werden.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Vitrine.png)
