@@ -4,6 +4,8 @@
 2.Moodboard
 3.3D Modelle
 
+// post processing Effekte
+
 ## Vision
 Ziel ist es ein Lernspiel im Indie Design mit 3D Modellen die möglichst wenig Polygone besitzen zu entwicklen. 
 
