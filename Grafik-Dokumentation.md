@@ -23,6 +23,8 @@ des Dorfes dienen wie man dieses designen und aufbauen könnte.
 
 ## 3D Modelle
 
+//kurzer Text zu blender : was, warum, 
+
 ### Landschaft
 
 Folgende Rendering zeigt die auswahl der Bäume welche für die Landschaft verwendet werden.
