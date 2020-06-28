@@ -56,11 +56,12 @@ Um ein Objekt zu kaufen wird die Aktionstaste "F" benötigt.
 F  | ausgewähltes Objekt kaufen
 
 
-##Quizsystem
 
+## Quizsystem
 Wenn ein Kampf beginnt kann man  mit der Linken Maustaste die gewünschte Antwort anklicken.
 
 Linke Maustaste | Antwort auswählen
+
 
 ## Lernsystem
 Im dorf gibt es eine Lernhilfe um das Quiz im spiel zu üben ohne Leben zu verlieren und eine bessere Chancen gegen die Monster zu haben.
