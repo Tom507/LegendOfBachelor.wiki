@@ -38,6 +38,10 @@ aber auch herein zoomen, um mehr Details zu sehen.
 
 Mausrad | Kamera Zommen
 
+Objekte werden mit der  Taste **F** verwendet
+
+F | Item verwenden
+
 Im **Shop** kann man in das Kaufmenü kommen, indem man die Aktionstaste **F** drückt, während man davor steht.
 Um den  Shop wieder zu verlassen drückt man ESC.
 
@@ -95,3 +99,9 @@ Hat man die drei Zwischenbosse besiegt und deren Schlüssel eingesammelt, hat ma
 Diese beziehen sich auf das gesamte Wissen des Moduls Softwareentwicklung.
 Es wird eine bestimmte Anzahl an Fragen gestellt. Mindestens die Hälfte dieser Fragen muss richtig beantwortet werden,  
 um Lucke zu besiegen und Prinzessin Bachelor zu befreien.
+
+
+## Luckes Lair
+
+Um Zugang zum Engegner zu erlangen ist es notwendig von allen Bossmonstern die 3 Schlüssel zu erhalten.
+Diese Schlüssel werden mit der Taste F verwendet.
