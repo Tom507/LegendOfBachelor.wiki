@@ -1,11 +1,10 @@
 
-# 1. Vision
+## 1. Vision
 
-# 2. Moodboard
+## 2. Moodboard
 
-# 3. 3D Modelle
+## 3. 3D Modelle
 
-# 4. post processing Effekte
 
 ## Vision
 Ziel ist es ein Lernspiel im Indie Design mit 3D Modellen die möglichst wenig Polygone besitzen zu entwicklen. 
