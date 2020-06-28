@@ -1,8 +1,6 @@
 
 ## 1. Vision
-
 ## 2. Moodboard
-
 ## 3. 3D Modelle
 
 
