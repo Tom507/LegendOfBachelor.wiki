@@ -9,7 +9,7 @@
 Ziel ist es ein Lernspiel im Indie Design mit 3D Modellen die möglichst wenig Polygone besitzen zu entwicklen. 
 
 ## Verwendete Software
-Für die Erstellung der 3D Modelle und und Animationen wird mit Blender gearbeitet.
+Für die Erstellung der 3D Modelle und Animationen wird mit Blender gearbeitet.
  
 ## Moodboard
 Folgende Grafiken zeigen den Low Poly Stil der im Projekt verfolgt werden soll.
