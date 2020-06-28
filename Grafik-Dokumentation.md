@@ -1,17 +1,13 @@
 
-### 1. Vision
-### 2. Moodboard
-### 3. 3D Modelle
 
 
-
-## 1.Vision
+## Vision
 Ziel ist es ein Lernspiel im Indie Design mit 3D Modellen die möglichst wenig Polygone besitzen zu entwicklen. 
 
 ## Verwendete Software
 Für die Erstellung der 3D Modelle und Animationen wird mit Blender gearbeitet.
  
-## 2.Moodboard
+## Moodboard
 Folgende Grafiken zeigen den Low Poly Stil der im Projekt verfolgt werden soll.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/56993-wip11.png )
@@ -23,7 +19,7 @@ des Dorfes dienen wie man dieses designen und aufbauen könnte.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/P1020780-1024x733.png)
 
 
-## 3.3D Modelle
+## 3D Modelle
 
 //kurzer Text zu blender : was, warum, 
 
