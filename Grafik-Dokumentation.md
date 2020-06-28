@@ -16,7 +16,7 @@ des Dorfes dienen wie man dieses designen und aufbauen könnte.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/P1020780-1024x733.png)
 
 
-## Verwendete Software
+## Software
 Für die Erstellung der 3D Modelle und Animationen wird mit Blender gearbeitet.
  
 
