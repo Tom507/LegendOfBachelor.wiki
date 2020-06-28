@@ -72,8 +72,10 @@ Dieser Charakter ist ein weiterer von 3 größeren Gegnern welche man besiegen m
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/bug.JPG)
 
-#Bossmonster
+# Bossmonster:
+
 ### Scrooge Mc Duck
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/boss_duck.png)
 
 ### Pastastein
