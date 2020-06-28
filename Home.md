@@ -33,7 +33,7 @@ D |  Nach rechts laufen
 
 A |  Nach links laufen
 
-Um einen besseren Überblick von seiner Umgebung zu bekommen, kann man mit dem Mausrad in die Szene heraus zoomen, 
+Um einen besseren Überblick von seiner Umgebung zu bekommen, kann man mit dem **Mausrad** in die Szene heraus zoomen, 
 aber auch herein zoomen, um mehr Details zu sehen.
 
 Mausrad | Kamera Zommen
@@ -62,16 +62,16 @@ F  | ausgewähltes Objekt kaufen
 
 
 ## Quizsystem
-Wenn ein Kampf beginnt kann man  mit der Linken Maustaste die gewünschte Antwort anklicken.
+Wenn ein Kampf beginnt kann man  mit der **Linken Maustaste** die gewünschte Antwort anklicken.
 
 Linke Maustaste | Antwort auswählen
 
 
 ## Lernsystem
 Im dorf gibt es eine Lernhilfe um das Quiz im spiel zu üben ohne Leben zu verlieren und eine bessere Chancen gegen die Monster zu haben.
-Dafür drückt man die Taste F für Aktionen um mit der Kommilitonin zu reden.
+Dafür drückt man die Taste **F** für Aktionen um mit der Kommilitonin zu reden.
 Im Menü hat man dann eine auswahl für das Themengebiet das man mit Ihr üben möchte.
-Und wie gewohnt aus dem Quizsystem mit der Linken Maustaste eine Antwort auswählen.
+Und wie gewohnt aus dem Quizsystem mit der **Linken Maustaste** eine Antwort auswählen.
 
 
 ## Kampfsystem
@@ -81,7 +81,7 @@ oder der Spieler bleibt stehen, stellt sich dem Kampf und tritt somit dem Monste
 
 
 Tritt der Gegner dem Monster mutig entgegen, beginnt der Kampf und dem Spieler wird eine Frage mit 4 Antwortmöglichkeiten gestellt.
-Wählt der Spieler mit der linken Maustaste die richtige Antwort aus, verpasst er dem Gegner einen erfolgreichen Schlag mit seiner Waffe und fügt diesem Schaden zu.
+Wählt der Spieler mit der **linken Maustaste** die richtige Antwort aus, verpasst er dem Gegner einen erfolgreichen Schlag mit seiner Waffe und fügt diesem Schaden zu.
 
 
 LMB | Antwort wählen
@@ -104,4 +104,4 @@ um Lucke zu besiegen und Prinzessin Bachelor zu befreien.
 ## Luckes Lair
 
 Um Zugang zum Engegner zu erlangen ist es notwendig von allen Bossmonstern die 3 Schlüssel zu erhalten.
-Diese Schlüssel werden mit der Taste F verwendet.
+Diese Schlüssel werden mit der Taste *F* verwendet.
