@@ -14,7 +14,7 @@ Ziel ist es ein Lernspiel im Indie Design mit 3D Modellen die möglichst wenig P
 
 Folgende Grafiken zeigen den Low Poly Stil der im Projekt verfolgt werden soll.
 
-![](https://github.com/Tom507/LegendOfBachelor/blob/master/56993-wip11.png)
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/56993-wip11.png {width=40px height=400px})
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/a7NTK.png)
 
 Folgende Referenz eines alten Mittelalterdorfes soll zur orientierung 
@@ -72,6 +72,14 @@ Dieser Charakter ist ein weiterer von 3 größeren Gegnern welche man besiegen m
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/bug.JPG)
 
+#Bossmonster
+### Scrooge Mc Duck
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/boss_duck.png)
+
+### Pastastein
+
+### Bugsplat
+
 # Endgegener:
 ### Evil Lucke
 
@@ -91,7 +99,7 @@ Sie wurde von Evil Lucke entführt und muss vom Spieler befreit werden.
 
 # Items:
 
-Folgende Items wie Rüstung, Waffen und Tränke sind im spiel zu erhalten.
+Folgende Items wie Rüstung, Waffen, Tränke sowie Schlüssel sind im spiel zu erhalten.
 
 ### Degen
 
@@ -119,6 +127,12 @@ Folgendes Bild zeigt einen Heiltrank, mit dem es dem Spieler möglich ist sein L
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Heiltrank.png)
 
+
+### Schlüssel
+
+Folgender Schlüssel dient im spiel dazu um die Tore zu Luckes Lair zu Öffnen und sind von Bossmonstern erhältlich.
+
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/schl%C3%BCssel.png)
 # Objekte:
 
 ### Bücher
