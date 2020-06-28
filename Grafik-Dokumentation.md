@@ -121,7 +121,7 @@ Folgendes Bild zeigt einen Heiltrank, mit dem es dem Spieler möglich ist sein L
 Die Bücher welches davon ein Charakter im Dorf in der Hand hält und liest, 
 dienen dazu um sich Wissen anzueigenen oder nachzulesen.
 
-![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_B%C3%BCcher_rigth.png)
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/Buch.png)
 
 # Dorf:
 
