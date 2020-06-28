@@ -68,10 +68,10 @@ Linke Maustaste | Antwort auswählen
 
 
 ## Lernsystem
-Im dorf gibt es eine Lernhilfe um das Quiz im spiel zu üben ohne Leben zu verlieren und eine bessere Chancen gegen die Monster zu haben.
-Dafür drückt man die Taste **F** für Aktionen um mit der Kommilitonin zu reden.
-Im Menü hat man dann eine auswahl für das Themengebiet das man mit Ihr üben möchte.
-Und wie gewohnt aus dem Quizsystem mit der **Linken Maustaste** eine Antwort auswählen.
+Im Dorf gibt es eine Lernhilfe, um das Quiz im Spiel zu üben, ohne Leben zu verlieren und eine bessere Chance gegen die Monster zu haben.
+Dafür drückt man die Taste **F** für Aktionen, um mit der Kommilitonin zu reden.
+Im Menü hat man dann eine Auswahl für das Themengebiet, das man mit ihr üben möchte.
+Und wie aus dem Quiz-System bekannt, wird mit der **Linken Maustaste** eine Antwort ausgewählt.
 
 
 ## Kampfsystem
@@ -80,7 +80,7 @@ Entweder der Spieler entscheidet sich für die Flucht und rennt solange davon, b
 oder der Spieler bleibt stehen, stellt sich dem Kampf und tritt somit dem Monster mutig entgegen.
 
 
-Tritt der Gegner dem Monster mutig entgegen, beginnt der Kampf und dem Spieler wird eine Frage mit 4 Antwortmöglichkeiten gestellt.
+Tritt der Spieler dem Monster mutig entgegen, beginnt der Kampf und dem Spieler wird eine Frage mit 4 Antwortmöglichkeiten gestellt.
 Wählt der Spieler mit der **linken Maustaste** die richtige Antwort aus, verpasst er dem Gegner einen erfolgreichen Schlag mit seiner Waffe und fügt diesem Schaden zu.
 
 
@@ -89,7 +89,7 @@ LMB | Antwort wählen
 Wird die Frage Falsch beantwortet, bekommt der Spieler Schaden. 
 Diesen kann er mit einer Rüstung, die er im Shop kaufen kann, mindern.
 
-Je nachdem welche Monsterart einem gegenübersteht, muss man mehr oder weniger Fragen richtig beantworten, um diese zu besiegen.
+Je nachdem, welche Monsterart einem gegenübersteht, muss man mehr oder weniger Fragen richtig beantworten, um diese zu besiegen.
 Dementsprechend muss man für Zwischenbosse viele Fragen richtig beantworten
 
 ## Zwischenbosse
@@ -103,5 +103,5 @@ um Lucke zu besiegen und Prinzessin Bachelor zu befreien.
 
 ## Luckes Lair
 
-Um Zugang zum Engegner zu erlangen ist es notwendig von allen Bossmonstern die 3 Schlüssel zu erhalten.
-Diese Schlüssel werden mit der Taste **F** verwendet.
+Um Zugang zum Endgegner zu erlangen, ist es notwendig, von allen drei Bossmonstern je einen Schlüssel zu erhalten.
+Diese Schlüssel werden mit der Taste **F** an den Toren zu Luckes Lair verwendet.
