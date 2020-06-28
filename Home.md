@@ -26,8 +26,11 @@ und die Prinzessin aus seiner Festung zu befreien.
 Um sein Ziel verfolgen zu können, kann man sich mit den Pfeiltasten oder  **W,A,S,D** frei in der 3D Szene **bewegen**.
 
 W |  Vorwärts laufen
+
 S |  Rückwärtslaufen
+
 D |  Nach rechts laufen
+
 A |  Nach links laufen
 
 Um einen besseren Überblick von seiner Umgebung zu bekommen, kann man mit dem Mausrad in die Szene heraus zoomen, 
