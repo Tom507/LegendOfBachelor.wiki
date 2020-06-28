@@ -2,7 +2,7 @@
 
 
 ## Vision
-Ziel ist es ein Lernspiel im Indie Design mit 3D Modellen die möglichst wenig Polygone besitzen zu entwicklen. 
+Ziel ist es ein Lernspiel im Indie Design mit 3D Modellen, die möglichst wenig Polygone besitzen zu entwickeln. 
 
 ## Moodboard
 Folgende Grafiken zeigen den Low Poly Stil der im Projekt verfolgt werden soll.
@@ -10,29 +10,29 @@ Folgende Grafiken zeigen den Low Poly Stil der im Projekt verfolgt werden soll.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/56993-wip11.png )
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/a7NTK.png)
 
-Folgende Referenz eines alten Mittelalterdorfes soll zur orientierung 
-des Dorfes dienen wie man dieses designen und aufbauen könnte.
+Folgende Referenz eines alten Mittelalterdorfes soll der Orientierung 
+dienen, wie man das Dorf im Spiel designen und aufbauen könnte.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/P1020780-1024x733.png)
 
 
 ## Software
-Für die Erstellung der 3D Modelle und Animationen wird mit Blender gearbeitet.
+Für die Erstellung der 3D Modelle und Animationen wird mit Blender in der Version 2.8 gearbeitet.
  
 
 ## 3D Modelle
 
-//kurzer Text zu blender : was, warum, 
+//kurzer Text zu Blender : was, warum, 
 
 ### Landschaft
 
-Folgende Rendering zeigt die auswahl der Bäume welche für die Landschaft verwendet werden.
+Folgendes Rendering zeigt die Auswahl der Bäume welche für die Landschaft verwendet werden.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Baum_collection.png)
 
 ### Luckes Lair
 
-Hier wird das Lair vom Endgegener Evil Lucke gezeigt in welche man sich Eintritt verschaffen muss 
+Hier wird das Lair vom Endgegener Evil Lucke gezeigt, in welches man sich Eintritt verschaffen muss, 
 um gegen ihn antreten zu können.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/lair.JPG)
@@ -58,7 +58,7 @@ Folgende Studenten werden von dem bösen Lucke gefangengehalten
 
 ### Evil_Duck
 
-Evil Duck ist einer von 3 größerer Gegner der zu bezwingen ist um Zugang zu Evil Lucke zu bekommen ist die Ente Evil Duck.
+Evil Duck ist einer von 3 größeren Gegnern, der zu bezwingen ist, um Zugang zu Evil Lucke zu bekommen.
 Diese sieht man auf folgendem Bild.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_EvilDuck.png)
@@ -71,18 +71,18 @@ Dieser Charakter ist ein weiterer von 3 größeren Gegnern welche man besiegen m
 
 # Bossmonster:
 
-### Scrooge Mc Duck
+### Scrooge McDuck
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/boss_duck.png)
 
 ### Pastastein
 
-### Bugsplat
+### Bugsplatt
 
-# Endgegener:
+# Endgegner:
 ### Evil Lucke
 
-Folgender Charakter, Evil Lucke, ist der Endgegner des spiels, welchen man mit all seinem Wissen besiegen muss um Prinzessin Bachelor zu befreien.
+Folgender Charakter, Evil Lucke, ist der Endgegner des Spiels, welchen man mit all seinem Wissen besiegen muss, um Prinzessin Bachelor zu befreien.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Lucke.png)
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Evil_L.png)
@@ -98,46 +98,47 @@ Sie wurde von Evil Lucke entführt und muss vom Spieler befreit werden.
 
 # Items:
 
-Folgende Items wie Rüstung, Waffen, Tränke sowie Schlüssel sind im spiel zu erhalten.
+Folgende Items, wie Rüstung, Waffen, Tränke sowie Schlüssel, sind im Spiel zu erhalten.
 
 ### Degen
 
-Der Degen, welchen man hier sieht, ist eine Angriffswaffe um den Gegnern mehr Schaden zuzufügen.
+Der Degen, welchen man hier sieht, ist eine Angriffswaffe, um den Gegnern mehr Schaden zuzufügen.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Degen.png)
 
 ### Rüstung
 
-Folgende Rüstung besteht aus folgenden 4 Teilen.
+Folgende Rüstung besteht aus folgenden 4 Teilen:
 Helm, Oberteil, Handschuhe, Stiefel.
-Jedes Teil ist seperat im Shop zu kaufen und verbessert entweder die Verteidung im Kampf.
+Jedes Teil ist separat im Shop zu kaufen und verbessert die Verteidigung im Kampf.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_R%C3%BCstung_spieler.png)
 
 ### Schild
 
-Mit dem Schild, welches man auf folgendem Bild und der Spieler in der Hanfd halten kann, ist es möglich die Verteidung des Spielers zu erhöhen, so dass dieser weniger Schaden erleidet.
+Mit dem Schild, welches man auf folgendem Bild sieht, und der Spieler in der Hand halten kann, ist es möglich die Verteidigung des Spielers zu erhöhen, sodass dieser weniger Schaden erleidet.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Schild.png)
 
 ### Heiltrank
 
-Folgendes Bild zeigt einen Heiltrank, mit dem es dem Spieler möglich ist sein Leben nach einem Kampf wieder aufzufüllen.
+Folgendes Bild zeigt einen Heiltrank, mit dem es dem Spieler möglich ist, sein Leben nach einem Kampf wieder aufzufüllen.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Heiltrank.png)
 
 
 ### Schlüssel
 
-Folgender Schlüssel dient im spiel dazu um die Tore zu Luckes Lair zu Öffnen und sind von Bossmonstern erhältlich.
+Folgender Schlüssel dient im Spiel dazu, die Tore zu Luckes Lair zu öffnen. Man erhält jeweils einen Schlüssel nach einem erfolgreichen Kampf gegen eines
+der drei Bossmonster.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/schl%C3%BCssel.png)
 # Objekte:
 
 ### Bücher
 
-Die Bücher welches davon ein Charakter im Dorf in der Hand hält und liest, 
-dienen dazu um sich Wissen anzueigenen oder nachzulesen.
+Die Bücher, welche ein Charakter im Dorf in der Hand hält und liest, 
+dienen dazu, sich Wissen anzueignen oder nachzulesen.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_B%C3%BCcher_front.png)
 
@@ -147,25 +148,25 @@ Folgende Bilder zeigen die Gebäude aus denen das Dorf gebaut wird.
 
 ### Scheune
 
-Die Scheune dient für ein realistischeres Gefühl für den Spieler wenn dieser sich genauer im Dorf umschaut.
+Die Scheune dient für ein realistischeres Gefühl für den Spieler, wenn dieser sich genauer im Dorf umschaut.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/scheune.JPG)
 
 ### Shop
 
-Im Shop gibt es die Möglichkeit mit diesem zu interagieren und sich ausrüstung oder Items zu kaufen.
+Im Shop gibt es die Möglichkeit mit diesem zu interagieren und sich Ausrüstung oder Items zu kaufen.
 Auf der Ladentheke sind diese Items ausgestellt.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Laden_WIP.png)
 
 ### Regal
 
-Folgendes Regal dient dem shop zur Dekoration damit dieser nicht so leer steht.
+Folgendes Regal dient dem Shop zur Dekoration damit dieser nicht so leer steht.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/ShopRegal.png)
 
 ### Vitrine
 
-Die Vitrine gibt dem Shop ebenfalls mehr realismus und soll mit  Items befüllt werden.
+Die Vitrine gibt dem Shop ebenfalls mehr Realismus und soll mit  Items befüllt werden.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Vitrine.png)
