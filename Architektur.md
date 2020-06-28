@@ -41,6 +41,10 @@ Die **[Player]** Klasse hat die Funktion [Bewegung], [Interaction],  [Abbruch] u
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Spieler_Neu.png)
 
+Die **[Player]** Klasse hat die Funktion [Bewegung], [Interaction],  [Abbruch] und  [Pausierung]. Außerdem hat sie Variablen für [Hp],  [Defens]  und [Offens] Werte,  sowie ein Inventar für die Artefakte des Spielers. Der Spieler besitzt eine [currentstate] Variable die den Playerstate für einen Switch Case speichert. Es gibt die Playerstates [Kampf], [Bewegen], [Pausierend] und [Shopend].
+
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Spieler_Neu.png)
+
 ## Interactebel Trigger
 
 
@@ -51,9 +55,6 @@ Sobalt der [Player] eine [Interaction Box] betritt und dort Die [Interaction] Ta
 Die [Bilbiothek] im Spiel hat das Ziel den spieler auf die Kämpfe außerhalb der Stadt vorzubereiten. Hierzu gibt es in der Stadt eine [Lern-Kommilitonin]. Wenn mit ihr [Interagriet] wird kann der Spieler aus den 4 Fragenbereichen einen Auswählen und die Fragen dort üben ohne Konsequentzen zu fürchten, denn er erhält weder Schaden noch teilt er welchen aus. Der Spieler Kann außerdem mit Hilfe der [Escape] Taste vom Fragen wieder in den Auswahlbischirm gelangen und durch nochmalinge betätigung der Escape taste die Bilbiothek ganz verlassen.
 
 
-Die **[Player]** Klasse hat die Funktion [Bewegung], [Interaction],  [Abbruch] und  [Pausierung]. Außerdem hat sie Variablen für [Hp],  [Defens]  und [Offens] Werte,  sowie ein Inventar für die Artefakte des Spielers. Der Spieler besitzt eine [currentstate] Variable die den Playerstate für einen Switch Case speichert. Es gibt die Playerstates [Kampf], [Bewegen], [Pausierend] und [Shopend].
-
-![](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Spieler_Neu.png)
 ### Das **[Monster]**
 Das **[Monster]** hat eine [Animations/Bewegungs] Funktion und ist in der Lage, den [Player] in einen Kampf zu ziehen [Playerstate = [Kampf]]. Andersherum hat auch der [Player] die Möglichkeit, fliehende [Monster] anzugreifen, wenn er ihnen zu nahe kommt. Folglich hat auch die [Monster] Klasse eine [currentstate] Varibale, um den [AIstate] zu speichern. Die Interaktionen der beiden Modelle [Player] und [Monster], oder [Player] und [Shop], erfolgt über [Trigger] und die Funktion [onTriggerEnter] von UNITY. Die [OnTriggerEnter]-Funktion beschreibt, was beim Eintritt in einen Trigger z.B. [PLayer oder [Monster], in diesem bestimmten Fall passiert. Beispielsweise [Monster] trifft auf [Player] --> [Kampf] beginnt.
 
