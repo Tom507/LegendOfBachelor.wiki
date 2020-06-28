@@ -42,11 +42,13 @@ Im **Shop** kann man in das Kaufmenü kommen, indem man die Aktionstaste **F** d
 Um den  Shop wieder zu verlassen drückt man ESC.
 
 F   | Shop betreten
+
 ESC | Shop verlassen
 
 Um ein Objekt im Shop auszuwählen, wechselt man die Objekte mit den Bewegungstasten durch die Gegenstände durch.
 
 A  | <-   ein Objekt weiter nach links
+
 D  | ->   ein Objekt weiter nach rechts
 
 Um ein Objekt zu kaufen wird die Aktionstaste "F" benötigt.
@@ -54,6 +56,17 @@ Um ein Objekt zu kaufen wird die Aktionstaste "F" benötigt.
 F  | ausgewähltes Objekt kaufen
 
 
+##Quizsystem
+
+Wenn ein Kampf beginnt kann man  mit der Linken Maustaste die gewünschte Antwort anklicken.
+
+Linke Maustaste | Antwort auswählen
+
+## Lernsystem
+Im dorf gibt es eine Lernhilfe um das Quiz im spiel zu üben ohne Leben zu verlieren und eine bessere Chancen gegen die Monster zu haben.
+Dafür drückt man die Taste F für Aktionen um mit der Kommilitonin zu reden.
+Im Menü hat man dann eine auswahl für das Themengebiet das man mit Ihr üben möchte.
+Und wie gewohnt aus dem Quizsystem mit der Linken Maustaste eine Antwort auswählen.
 
 
 ## Kampfsystem
