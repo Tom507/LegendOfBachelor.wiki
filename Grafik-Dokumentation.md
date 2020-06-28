@@ -14,7 +14,7 @@ Ziel ist es ein Lernspiel im Indie Design mit 3D Modellen die möglichst wenig P
 
 Folgende Grafiken zeigen den Low Poly Stil der im Projekt verfolgt werden soll.
 
-![width="200" height="200"](https://github.com/Tom507/LegendOfBachelor/blob/master/56993-wip11.png)
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/56993-wip11.png)
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/a7NTK.png)
 
 Folgende Referenz eines alten Mittelalterdorfes soll zur orientierung 
