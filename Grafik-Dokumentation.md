@@ -48,6 +48,10 @@ Folgender Charakter stellt den Spieler dar, den man steuern kann.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Held.png)
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Spieler_WalkCycle.png)
 
+
+### Gefangene
+
+
 # Monster:
 
 ### Evil_Duck
