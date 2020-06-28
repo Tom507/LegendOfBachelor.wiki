@@ -51,6 +51,11 @@ Folgender Charakter stellt den Spieler dar, den man steuern kann.
 
 ### Gefangene
 
+Folgende Studenten werden von dem bösen Lucke gefangengehalten
+
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/Gefangene.png)
+
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/Gefangener.png)
 
 # Monster:
 
