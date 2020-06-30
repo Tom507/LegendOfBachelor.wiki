@@ -1,8 +1,7 @@
 # Projekt Aufbau 
 
-Aus Entwicklersicht wollen wir klare Strukturen schaffen, um im Verlauf des Projekts einen möglichst sauberen Code zu erreichen. Daher teilen wir Game-Objekte in Klassen auf, die mal nur ein Objekt,  wie die [Player] Klasse, oder auch mal mehrere Objekte, wie [Interactabels], haben werden. Es muss eine Monster und Interactable Klasse geben, sowie Eine UI-Machine, eine Shop-, eine Bibliothek- und natürlich die Antagonisten Klasse.
+Aus Entwicklersicht wollen wir klare Strukturen schaffen, um im Verlauf des Projekts einen möglichst sauberen Code zu erreichen. Daher teilen wir Game-Objekte in Klassen auf, die mal nur ein Objekt,  wie die [Player] Klasse, oder auch mal mehrere Objekte, wie [Interactables], haben werden. Es muss eine Monster und Interactable Klasse geben, sowie Eine UI-Machine, eine Shop-, eine Bibliothek- und natürlich die [Boss] Klasse.
 
-// Übersichtsdiagramm
 ## Die Kommunikation
 Die Kommunikation zwischen den Klassen erfolgt durch Events, also Abonnements von Event-Methoden. Das heißt beispielsweise, dass die Methode [Interacting] vom Spieler ausgelöst wird. Bei der Ausführung der Methode wird ein Befehl an die Klasse [LoB-Events] geschickt.
 ```C#
@@ -41,14 +40,9 @@ Die **[Player]** Klasse hat die Funktionen [Bewegung], [Interaction],  [Abbruch]
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Spieler_Neu.png)
 
-Die **[Player]** Klasse hat die Funktion [Bewegung], [Interaction],  [Abbruch] und  [Pausierung]. Außerdem hat sie Variablen für [Hp],  [Defens]  und [Offens] Werte,  sowie ein Inventar für die Artefakte des Spielers. Der Spieler besitzt eine [currentstate] Variable die den Playerstate für einen Switch Case speichert. Es gibt die Playerstates [Kampf], [Bewegen], [Pausierend] und [Shopend].
+## Interactable Trigger
 
-![](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Spieler_Neu.png)
-
-## Interactabel Trigger
-
-
-Sobald der [Player] eine [Interaction Box] betritt und dort Die [Interaction] Taste [F] betätigt, besitzt die Interactionsbox eine vordefinierte Eigenschaft, die bestimmt was infolge der Spielerinteraktion passiert. Dieses Programmier-Modell wurde bei den [Toren] der Burg, sowie bei der [Bibliothek] und dem [Shop] verwendet.
+Sobald der [Player] eine Interaktionsbox betritt und dort die [Interaction] Taste [F] betätigt, besitzt die Interaktionsbox eine vordefinierte Eigenschaft, die bestimmt was infolge der Spielerinteraktion passiert. Dieses Programmier-Modell wurde bei den [Toren] der Burg, sowie bei der [Bibliothek] und dem [Shop] verwendet.
 
 ## Bibliothek
 
@@ -56,14 +50,15 @@ Die [Bibliothek] im Spiel hat das Ziel, den Spieler auf die Kämpfe außerhalb d
 
 
 ### Das **[Monster]**
-Das **[Monster]** hat eine [Animations/Bewegungs] Funktion und ist in der Lage, den [Player] in einen Kampf zu ziehen [Playerstate = [Kampf]]. Andersherum hat auch der [Player] die Möglichkeit, fliehende [Monster] anzugreifen, wenn er ihnen zu nahe kommt. Folglich hat auch die [Monster] Klasse eine [currentstate] Variable, um den [AIstate] zu speichern. Die Interaktionen der beiden Modelle [Player] und [Monster], oder [Player] und [Shop], erfolgt über [Trigger] und die Funktion [onTriggerEnter] von UNITY. Die [OnTriggerEnter]-Funktion beschreibt, was beim Eintritt in einen Trigger z.B. [Player] oder [Monster], in diesem bestimmten Fall passiert. Beispielsweise [Monster] trifft auf [Player] --> [Kampf] beginnt.
+Das **[Monster]** hat eine [Movement] Funktion und ist in der Lage, den [Player] in einen Kampf zu ziehen [Playerstate = [Fighting]]. Andersherum hat auch der [Player] die Möglichkeit, fliehende [Monster] anzugreifen, wenn er ihnen zu nahe kommt. Folglich hat auch die [Monster] Klasse eine [currentstate] Variable, um den [AIstate] zu speichern. Die Interaktionen der beiden Modelle [Player] und [Monster], oder [Player] und [Shop], erfolgt über [Trigger] und die Funktion [onTriggerEnter] von UNITY. Die [OnTriggerEnter]-Funktion beschreibt, was beim Eintritt in einen Trigger z.B. [Player] oder [Monster], in diesem bestimmten Fall passiert. Beispielsweise [Monster] trifft auf [Player] --> Kampf beginnt.
 
 ![Monster Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Montser_Neu.png)
 
 ### Das Quiz:
 
-Das [Quiz] stellt dem [Player] im Kampf eine Frage. Diese Frage wird vom [Player] entweder richtig oder falsch beantwortet.
-Bei richtiger Antwort fügt der [Player] dem [Monster] [Schaden] zu, bei falscher Antwort erhält der [Player][Schaden].
+Das [Quiz] stellt dem [Player] im Kampf eine Frage. Diese Frage wird vom [Player] entweder richtig oder falsch beantwortet. 
+//UI toggler noch einfügen Quiz : 182
+Bei richtiger Antwort fügt der [Player] dem [Monster] Schaden ([DealDamage]) zu, bei falscher Antwort erhält der [Player] Schaden ([TakeDamage]).
 Die visuelle Umsetzung der beiden Ergebnisse übernimmt die [UIMachine] mit den Funktionen [flashRight()/flashWrong()].
 Der Kampf läuft nach beantworteter Frage weiter, durch die Funktion [NextQuestion] wird dem [Player] eine weitere Frage
 gestellt.
