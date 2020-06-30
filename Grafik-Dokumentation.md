@@ -21,11 +21,11 @@ dienen, wie man das Dorf im Spiel designen und aufbauen könnte.
 
 ### Software
 Für die Erstellung der 3D Modelle und Animationen wird mit Blender in der Version 2.8 gearbeitet da diese Software kostenlos zur Verfügung steht.
-Blender ist eine 3D Modelierungssoftware mit welcher man auch Animationen der 3D Modelle anfertigen kann sowie Shader, sprich Farbe, den modellen geben kann.
-Dadurch ist es möglich 3D Objekte für die szenen zu produzieren und das gewünschten Design zu erzeugen.
+Blender ist eine 3D Modellierungssoftware, mit welcher man auch Animationen der 3D Modelle anfertigen kann, sowie Shader, sprich Farbe, den Modellen geben kann.
+Dadurch ist es möglich 3D Objekte für die Szenen zu produzieren und das gewünschte Design zu erzeugen.
 ### Landschaft
 
-Folgendes Rendering zeigt die Auswahl der Bäume welche für die Landschaft verwendet werden.
+Folgendes Rendering zeigt die Auswahl der Bäume, welche für die Landschaft verwendet werden.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_Baum_collection.png)
 
@@ -47,7 +47,7 @@ Folgender Charakter stellt den Spieler dar, den man steuern kann.
 
 ### Gefangene
 
-Folgende Studenten werden von dem bösen Lucke gefangengehalten
+Folgende Studenten werden von Evil Lucke gefangengehalten
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Gefangene.png)
 
@@ -64,7 +64,7 @@ Diese sieht man auf folgendem Bild.
 
 ### Bug
 
-Dieser Charakter ist ein weiterer von 3 größeren Gegnern welche man besiegen muss um Zugang zum Lair zu erhalten.
+Dieser Charakter ist ein weiterer von 3 größeren Gegnern, welche man besiegen muss, um Zugang zum Lair zu erhalten.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/bug.JPG)
 
@@ -90,7 +90,7 @@ Folgender Charakter, Evil Lucke, ist der Endgegner des Spiels, welchen man mit a
 
 ### Prinzessin Bachelor
 
-Dieser Charakter, welchen man auf folgendem Bild sieht ist Prinzessin Bachelor.
+Dieser Charakter, welchen man auf folgendem Bild sieht, ist Prinzessin Bachelor.
 Sie wurde von Evil Lucke entführt und muss vom Spieler befreit werden.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Spieler_W.png)
@@ -107,9 +107,8 @@ Der Degen, welchen man hier sieht, ist eine Angriffswaffe, um den Gegnern mehr S
 
 ### Rüstung
 
-Folgende Rüstung besteht aus folgenden 4 Teilen:
+Folgende Rüstung besteht aus 4 Teilen:
 Helm, Oberteil, Handschuhe, Stiefel.
-Jedes Teil ist separat im Shop zu kaufen und verbessert die Verteidigung im Kampf.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/LP_R%C3%BCstung_spieler.png)
 
@@ -128,8 +127,7 @@ Folgendes Bild zeigt einen Heiltrank, mit dem es dem Spieler möglich ist, sein 
 
 ### Schlüssel
 
-Folgender Schlüssel dient im Spiel dazu, die Tore zu Luckes Lair zu öffnen. Man erhält jeweils einen Schlüssel nach einem erfolgreichen Kampf gegen eines
-der drei Bossmonster.
+Folgender Schlüssel dient im Spiel dazu, die Tore zu Luckes Lair zu öffnen. Man erhält jeweils einen Schlüssel nach einem erfolgreichen Kampf gegen eines der drei Bossmonster.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/schl%C3%BCssel.png)
 # Objekte:
@@ -147,7 +145,7 @@ Folgende Bilder zeigen die Gebäude aus denen das Dorf gebaut wird.
 
 ### Scheune
 
-Die Scheune dient für ein realistischeres Gefühl für den Spieler, wenn dieser sich genauer im Dorf umschaut.
+Die Scheune sorgt für ein realistischeres Gefühl für den Spieler, wenn dieser sich genauer im Dorf umschaut.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/scheune.JPG)
 
@@ -160,7 +158,7 @@ Auf der Ladentheke sind diese Items ausgestellt.
 
 ### Regal
 
-Folgendes Regal dient dem Shop zur Dekoration damit dieser nicht so leer steht.
+Folgendes Regal dient dem Shop zur Dekoration, damit dieser nicht so leer steht.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/ShopRegal.png)
 
