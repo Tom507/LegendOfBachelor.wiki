@@ -67,17 +67,15 @@ Tritt nun das Event Kampf-Ende auf, wird die UIMachine zurück auf die GameUI ge
 
 ### Das UI:
 
-Das User Interface (UI) von "Legend Of Bachelor" ist in die Bereiche GameUI, QuizUI und ShopUI untergliedert (weitere Bereiche, wie BibliothekUI, folgen).
+Das User Interface (UI) von "Legend Of Bachelor" ist in die Bereiche GameUI, QuizUI, BibliothekUI und ShopUI untergliedert.
 
 #### GameUI:
-  Das GameUI ist das UI, das der Spieler während er über die Karte läuft sieht. Aktuell beinhaltet es nur den Lebensbalken 
-  des Spielers.
-  Folgen sollen noch Elemente, die dem Spieler zeigen, wie viele Schlüssel, wie viel Geld und wie viele Erfahrungspunkte 
-  er hat.
+  Das GameUI ist das UI, das der Spieler während er über die Karte läuft sieht. Es beinhaltet den Lebensbalken des Spielers, sowie die Anzeigen für Schlüssel und Lebenstränke.
+  Folgen soll die Anzeige für Geld.
   Auch ein kleines Inventar für die im Shop gekauften Items soll noch implementiert werden.
 
 #### QuizUI:
-  Das QuizUI öffnet sich, sobald ein Monster den Trigger-Radius des Spielers betritt. Zur Zeit werden folgende Elemente 
+  Das QuizUI öffnet sich, sobald ein Monster den Trigger-Radius des Spielers betritt. Es werden folgende Elemente 
   eingeschaltet:
   - Lebensbalken des Spielers
   - Lebensbalken des Monsters
@@ -94,22 +92,17 @@ Das User Interface (UI) von "Legend Of Bachelor" ist in die Bereiche GameUI, Qui
   oder
   2. Der Spieler stirbt.
 
-  Weiterhin soll noch ein UI-Element implementiert werden, das nach dem Quiz anzeigt, was der Spieler gewonnen hat 
-  (Erfahrungspunkte, Geld, Schlüssel für Luckes Lair)
-
 #### ShopUI:
-  Das ShopUI geht auf, sobald der Spieler in den Trigger vor dem Shop tritt. Folgende UI-Elemente erscheinen:
-  - Ein Hinweistext oben links im Eck, in dem steht, wie man ein Item kauft und wie man den Shop wieder verlässt
+  Das ShopUI geht auf, sobald der Spieler in den Trigger vor dem Shop tritt und die Interaktionstaste "F" betätigt. Folgende UI-Elemente erscheinen:
+  - Ein Hinweistext oben links in der Ecke, in dem steht, wie man ein Item kauft und wie man den Shop wieder verlässt
   - Nachricht "Gekauft!" --> erscheint für 2 Sekunden, sobald der Spieler ein Item gekauft hat
-  - Nachricht "Nicht genug Geld" --> erscheint für 2 Sekunden, wenn der Spieler versucht ein Item zu kaufen, für das er 
+  - Nachricht "Nicht genug Geld" --> erscheint für 2 Sekunden, wenn der Spieler versucht ein Item zu kaufen, für das er
     nicht genug Geld hat
-
-  Angaben zum Preis der Items sollen noch folgen, sind bisher aber noch nicht implementiert.
 
 ![UI Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/ZustandUIMachine.PNG)
 
-#### BibliotheksUI:
-  Das BibliotheksUI öffnet sich, wenn der Spieler in den Trigger der Lernkommilitonin tritt und die Interaktionstaste "F" drückt.
+#### BibliothekUI:
+  Das BibliothekUI öffnet sich, wenn der Spieler in den Trigger der Lernkommilitonin tritt und die Interaktionstaste "F" drückt.
   Folgende UI-Elemente erscheinen:
   - Überschrift: "Was möchtest du heute lernen?"
   - 4 Buttons zum Auswählen der jeweiligen Kategorie (Allgemein, Wasserfall-Modell, V-Modell, Scrum)
