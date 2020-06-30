@@ -37,7 +37,7 @@ Die Event-Funktion [onInteracting()] löst dann eigene Methoden in den jeweilige
 ## Klassenstates
 
 
-Die **[Player]** Klasse hat die Funktionen [Bewegung], [Interaction],  [Abbruch] und  [Pausierung]. Außerdem hat sie Variablen für [Hp],  [Defense]  und [Offense] Werte,  sowie ein Inventar für die Artefakte des Spielers. Der Spieler besitzt eine [currentstate] Variable, die den Playerstate für einen Switch Case speichert. Es gibt die Playerstates [Kampf], [Bewegen], [Pausierend],[Shopend] und [TürÖffnend].
+Die **[Player]** Klasse hat die Funktionen [Bewegung], [Interaction],  [Abbruch] und  [Pausieren]. Außerdem hat sie Variablen für [Hp],  [Defense]  und [Offense] Werte,  sowie ein Inventar für die Artefakte des Spielers. Der Spieler besitzt eine [currentstate] Variable, die den Playerstate für einen Switch Case speichert. Es gibt die Playerstates [Kampf], [Bewegen], [Pausierend],[Shopend] und [TürÖffnend].
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Spieler_Neu.png)
 
