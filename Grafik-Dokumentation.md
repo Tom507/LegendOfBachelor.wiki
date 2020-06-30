@@ -15,16 +15,13 @@ dienen, wie man das Dorf im Spiel designen und aufbauen könnte.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/P1020780-1024x733.png)
 
-
-## Software
-Für die Erstellung der 3D Modelle und Animationen wird mit Blender in der Version 2.8 gearbeitet.
  
 
 ## 3D Modelle
 
 ### Software
 Für die Erstellung der 3D Modelle und Animationen wird mit Blender in der Version 2.8 gearbeitet da diese Software kostenlos zur Verfügung steht.
-Blender ist eine 3D Modeliierungssoftware mit welcher man auch Animationen der 3D Modelle anfertigen kann sowie Shader, sprich Farbe, den modellen geben kann.
+Blender ist eine 3D Modelierungssoftware mit welcher man auch Animationen der 3D Modelle anfertigen kann sowie Shader, sprich Farbe, den modellen geben kann.
 Dadurch ist es möglich 3D Objekte für die szenen zu produzieren und das gewünschten Design zu erzeugen.
 ### Landschaft
 
