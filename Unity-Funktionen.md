@@ -50,6 +50,7 @@ Dies wurde unterteilt in Scripting und Editor Features. Wobei nahezu alle Featur
   * Mithilfe von [NavMesh](https://docs.unity3d.com/Manual/nav-BuildingNavMesh.html) haben wir die begehbaren Areale auf unserer Karte berechnet.
   * [NavMesh Agents](https://docs.unity3d.com/Manual/nav-CreateNavMeshAgent.html) können diese nutzen um auf der Karte von Punkt zu Punkt zu navigieren.
 * [UI Elements](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/index.html)
+* [Post Processing](https://docs.unity3d.com/Manual/PostProcessingOverview.html)
 ### Editor Features
 * [Unity Terrain Tool](https://docs.unity3d.com/Manual/terrain-Tools.html)
   * ermöglicht uns ein Gelände für den Hintergrund dierekt im unity Editor zu erstellen.
