@@ -1,1 +1,0 @@
-![](https://github.com/Tom507/LegendOfBachelor/blob/master/LOBArchitecture.PNG)
