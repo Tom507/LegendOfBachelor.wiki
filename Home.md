@@ -19,7 +19,7 @@ welches auf einem Quiz basiert, abgefragt.
 Neben vielen kleinen Monstern gilt es, 3 große Gegner mit seinem Wissen zu besiegen, um den Zutritt zum
 Endgegner zu erhalten, welcher Prinzessin Bachelor entführt hat.
 
-Die Aufgabe am Ende des Spiels ist es, den Engegner, mit dem erlangten Wissen über Softwareentwicklung, zu besiegen 
+Die Aufgabe am Ende des Spiels ist es, den Endgegner, mit dem erlangten Wissen über Softwareentwicklung, zu besiegen 
 und die Prinzessin aus seiner Festung zu befreien.
 
 ## Steuerung
