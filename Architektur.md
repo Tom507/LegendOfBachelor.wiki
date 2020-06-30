@@ -11,7 +11,7 @@ Die Kommunikation zwischen den Klassen erfolgt durch Events, also Abonnements vo
         LOBEvents.current.Interacting();
     }
 ```
-Hier werden alle Abonennten-Methoden wie bei einer Postleitstelle verwaltet und dann an die Abonennten, die z.B. die [Interacting] Methode abonniert haben weitergeleitet. 
+Hier werden alle Abonnenten-Methoden wie bei einer Postleitstelle verwaltet und dann an die Abonnenten, die z.B. die [Interacting] Methode abonniert haben weitergeleitet. 
 ```C#
     public event Action onInteracting;
     public void Interacting()
