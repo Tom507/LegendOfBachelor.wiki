@@ -1,7 +1,7 @@
 # Was ist Unity, Warum Unity?
 Unity ist eine sehr vielseitig einsetzbare Game Engine, welche die Entwicklung von 3D-Anwendungen durch eine robuste Grafik- und Physik Engine und tonnenweise weiterer Features, sowie eine gute Benutzeroberfläche sehr erleichtert. Unity hat eine riesige Community, daher viele nutzbare Ressourcen, sowohl auf YouTube, als auch im integrierten Asset Store.
 # Wie ist Unity aufgebaut?
-Unitys Core ist compiled wenn man Unity herunterlädt. Wenn man mit Unity arbeitet, benutzt man in der Regel die grafische Oberfläche im Editor. In dieser erstellt man dann C# Klassen Scripts, die man an Objekte in Unity anhängt. Nun öffnet man diese mit einer beliebigen IDE, in unserem Fall Visual Studio 2019, und hat von hier aus den kompletten Zugriff auf alles, was im Spiel vor sich geht.
+Unitys Core ist compiled, wenn man Unity herunterlädt. Wenn man mit Unity arbeitet, benutzt man in der Regel die grafische Oberfläche im Editor. In dieser erstellt man dann C# Klassen Scripts, die man an Objekte in Unity anhängt. Nun öffnet man diese mit einer beliebigen IDE, in unserem Fall Visual Studio 2019, und hat von hier aus den kompletten Zugriff auf alles, was im Spiel vor sich geht.
 
 ## Unity Tutorials
 Es gibt sehr viele sehr gute Unity Tutorials im Internet und auch auf Youtube, hier sind ein paar gute adressen festgehalten:
