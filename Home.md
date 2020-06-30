@@ -36,7 +36,7 @@ A |  Nach links laufen
 Um einen besseren Überblick von seiner Umgebung zu bekommen, kann man mit dem **Mausrad** in die Szene heraus zoomen, 
 aber auch herein zoomen, um mehr Details zu sehen.
 
-Mausrad | Kamera Zommen
+Mausrad | Kamera Zoomen
 
 Objekte werden mit der  Taste **F** verwendet
 
