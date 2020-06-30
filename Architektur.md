@@ -92,7 +92,7 @@ Das User Interface (UI) von "Legend Of Bachelor" ist in die Bereiche GameUI, Qui
 
   Bei Beantwortung einer Frage werden für jeweils 3 Sekunden folgende Elemente eingeblendet:
   - Frage falsch beantwortet --> Text "Falsch" erscheint
-  - Frage richtig beantwortet --> Text "Richtig" und zwei Smilies erscheinen
+  - Frage richtig beantwortet --> Text "Richtig" und zwei Smileys erscheinen
 
   Das QuizUI schließt sich erst wieder, wenn:
   1. Alle Fragen beantwortet wurden, bzw. das Monster stirbt
