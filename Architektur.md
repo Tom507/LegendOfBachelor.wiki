@@ -63,7 +63,7 @@ Die visuelle Umsetzung der beiden Ergebnisse übernimmt die [UIMachine] mit den 
 Der Kampf läuft nach beantworteter Frage weiter, durch die Funktion [NextQuestion] wird dem [Player] eine weitere Frage
 gestellt.
 Tritt nun das Event Kampf-Ende auf, wird die UIMachine zurück auf die GameUI gesetzt und das Quiz wird beendet.
-![Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Quiz_Neu_Neu.png)
+![Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_Quiz_Neu_Neu.png.JPG)
 
 ### Das UI:
 
