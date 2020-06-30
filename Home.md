@@ -105,3 +105,4 @@ um Lucke zu besiegen und Prinzessin Bachelor zu befreien.
 
 Um Zugang zum Endgegner zu erlangen, ist es notwendig, von allen drei Bossmonstern je einen Schlüssel zu erhalten.
 Diese Schlüssel werden mit der Taste **F** an den Toren zu Luckes Lair verwendet.
+
