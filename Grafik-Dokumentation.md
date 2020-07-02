@@ -45,13 +45,7 @@ Folgender Charakter stellt den Spieler dar, den man steuern kann.
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/Spieler_WalkCycle.png)
 
 
-### Gefangene
 
-Folgende Studenten werden von Evil Lucke gefangengehalten
-
-![](https://github.com/Tom507/LegendOfBachelor/blob/master/Gefangene.png)
-
-![](https://github.com/Tom507/LegendOfBachelor/blob/master/Gefangener.png)
 
 # Monster:
 
@@ -68,17 +62,34 @@ Dieser Charakter ist ein weiterer von 3 größeren Gegnern, welche man besiegen 
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/bug.JPG)
 
+### Gefangene
+
+Folgende Studenten werden von Evil Lucke gefangengehalten und sind die letzte Hürde bevor man dem bösen Lucke gegenüber tritt.
+Diese vertreten sein lieblings Modell, Scrum.
+
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/Gefangene.png)
+
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/Gefangener.png)
+
 # Bossmonster:
 
 ### Scrooge McDuck
+
+Hier sehen sie eines der 3 Bossmonster, welches das Themengebiet "Allgemein" vertritt.
+Scrooge McDuck ist sehr Agressiv, da er seine Untergebenen Diener für ihre sehr starre Arbeitsweise nicht bezahlen will.
 
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/boss_duck.png)
 
 ### Pastastein
 
+Pastastein ist das zweite der  3 Bossmonster und vertritt das Themengebiet  V-Modell.
+
 ![](https://github.com/Tom507/LegendOfBachelor/blob/master/spagetthi_monster.png)
 
 ### Bugsplatt
+
+Das dritte Bossmonster Bugsplatt ist das letzte der  3 Bossmonster und vertritt das Wasserfall-Modell.
+
 
 
 
