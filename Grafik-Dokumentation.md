@@ -88,7 +88,8 @@ Pastastein ist das zweite der  3 Bossmonster und vertritt das Themengebiet  V-Mo
 
 ### Bugsplatt
 
-Das dritte Bossmonster Bugsplatt ist das letzte der  3 Bossmonster und vertritt das Wasserfall-Modell.
+Das dritte Bossmonster Bugsplatt ist das letzte der 3 Bossmonster und vertritt das Wasserfall-Modell.
+So ekelhaft wie dieses Modell für Evil Lucke ist so ekelhaft sind auch die Bugs in diesem Spiel.
 
 
 
