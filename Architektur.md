@@ -108,7 +108,7 @@ Das User Interface (UI) von "Legend Of Bachelor" ist in die Bereiche GameUI, Qui
   Drückt man während dem Quiz die Escape-Taste gelangt man wieder zurück zum Auswahlmenü. Ein weiteres Drücken auf Escape bringt einen zurück ins normale
   Spiel.
 
-![UI Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/ZustandUIMachine.PNG)
+![UI Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Zustandsdiagramm_UI.png)
 
 
 Die Kampfinteraktion:
