@@ -99,8 +99,6 @@ Das User Interface (UI) von "Legend Of Bachelor" ist in die Bereiche GameUI, Qui
   - Nachricht "Nicht genug Geld" --> erscheint für 2 Sekunden, wenn der Spieler versucht ein Item zu kaufen, für das er
     nicht genug Geld hat
 
-![UI Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/ZustandUIMachine.PNG)
-
 #### BibliothekUI:
   Das BibliothekUI öffnet sich, wenn der Spieler in den Trigger der Lernkommilitonin tritt und die Interaktionstaste "F" drückt.
   Folgende UI-Elemente erscheinen:
@@ -109,6 +107,9 @@ Das User Interface (UI) von "Legend Of Bachelor" ist in die Bereiche GameUI, Qui
   Klickt man auf einen der Buttons und wählt dadurch eine der Kategorien aus, öffnet sich das QuizUI (siehe oben).
   Drückt man während dem Quiz die Escape-Taste gelangt man wieder zurück zum Auswahlmenü. Ein weiteres Drücken auf Escape bringt einen zurück ins normale
   Spiel.
+
+![UI Quiz Zustandsdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/ZustandUIMachine.PNG)
+
 
 Die Kampfinteraktion:
 ![Sequenzdiagramm](https://github.com/Tom507/LegendOfBachelor/blob/master/Sequence%20Digram.jpg)
