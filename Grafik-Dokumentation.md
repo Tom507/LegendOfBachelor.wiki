@@ -76,7 +76,11 @@ Dieser Charakter ist ein weiterer von 3 größeren Gegnern, welche man besiegen 
 
 ### Pastastein
 
+![](https://github.com/Tom507/LegendOfBachelor/blob/master/spagetthi_monster.png)
+
 ### Bugsplatt
+
+
 
 # Endgegner:
 ### Evil Lucke
