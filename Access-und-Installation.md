@@ -1,5 +1,5 @@
-[https://github.com/Tom507/LegendOfBachelor/wiki/Access-und-Installation](https://github.com/Tom507/LegendOfBachelor/wiki/Access-und-Installation)# Öffnen sie Diesen Link
+# Öffnen sie Diesen Link
 
-[https://majortom507.itch.io/legendofbachelor](LegendOfBachelor auf itch io)
+[https://majortom507.itch.io/legendofbachelor](LegendOfBachelor)
 
 mit einem aktuellen Webbrowser Ihrer Wahl.
