@@ -1,9 +1,8 @@
 # Spielen
-Öffnen sie Diesen Link ::
 
 [**LegendOfBachelor auf itch.io**](https://majortom507.itch.io/legendofbachelor)
 
-mit einem aktuellen Webbrowser Ihrer Wahl.
+Öffnen sie Diesen Link mit einem aktuellen Webbrowser Ihrer Wahl.
 
 Alternativ kann auf der selben Seite eine ausführbare Kompilierte Version heruntergeladen werden, diese bietet bessere Grafik.
 
