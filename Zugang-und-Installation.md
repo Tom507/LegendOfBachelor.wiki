@@ -4,7 +4,7 @@
 
 Öffnen sie Diesen Link mit einem aktuellen Webbrowser Ihrer Wahl.
 
-Alternativ kann auf der selben Seite eine ausführbare, als exe Kompilierte Version heruntergeladen werden, diese bietet bessere Grafik.
+Alternativ kann auf der selben Seite eine ausführbare Kompilierte Version heruntergeladen werden, diese bietet bessere Grafik.
 
 # Source
 Der Source Code wurde Hier auf github hochgeladen unter ::
